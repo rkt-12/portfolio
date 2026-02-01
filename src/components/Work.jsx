@@ -9,6 +9,12 @@ const works = [
     projectLink: 'https://pixscribe-f.onrender.com/'
   },
   {
+    imgSrc: '/images/p4.png',
+    title: 'Formy-ai',
+    tags: ['NextJS', 'TypeScript','PostgeSQL','Gemini API'],
+    projectLink: 'https://formy-ai-xi.vercel.app/'
+  },
+  {
     imgSrc: '/images/p2.png',
     title: 'Brainwave - AI Chatting',
     tags: ['UI/UX','Tailwind','React'],
@@ -19,12 +25,6 @@ const works = [
     title: 'Portfolio',
     tags: ['React', 'Tailwind'],
     projectLink: '#'
-  },
-  {
-    imgSrc: '/images/p4.png',
-    title: 'Formy-ai',
-    tags: ['NextJS', 'TypeScript','PostgeSQL','Gemini API'],
-    projectLink: 'https://formy-ai-xi.vercel.app/'
   },
   {
     imgSrc: '/images/p5.png',

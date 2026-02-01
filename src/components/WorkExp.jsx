@@ -8,6 +8,27 @@ const WorkExp = () => {
         <div className="bg-zinc-800/50 p-5 rounded-2xl md:p-12 flex mb-5 mt-6 flex-col md:flex-row">
           <div className="w-full">
             <div className="text-zinc-50 font-semibold text-3xl pb-2">
+              DSA Intern - Crio.Do
+            </div>
+            <div className="text-zinc-400">Jan 2026 - Present</div>
+            <div className="text-zinc-400">
+              <ul className="list-disc ml-5">
+                <li>Creation and management of DSA problems on the Crio site.</li>
+                <li>Resolving tickets regarding queries of users on fullstack projects.</li>
+              </ul>
+            </div>
+          </div>
+          <div className="pl-4">
+            <img
+              src="/images/crio.jpg"
+              alt="BIT"
+              className="w-60 h-40 rounded-2xl hidden md:block"
+            />
+          </div>
+        </div>
+        <div className="bg-zinc-800/50 p-5 rounded-2xl md:p-12 flex mb-5 mt-6 flex-col md:flex-row">
+          <div className="w-full">
+            <div className="text-zinc-50 font-semibold text-3xl pb-2">
               Software Intern - Faralpha Technologies
             </div>
             <div className="text-zinc-400">June 2025 - August 2025</div>
@@ -24,27 +45,6 @@ const WorkExp = () => {
           <div className="pl-4">
             <img
               src="/images/companyLogo.jpeg"
-              alt="BIT"
-              className="w-60 h-40 rounded-2xl hidden md:block"
-            />
-          </div>
-        </div>
-        <div className="bg-zinc-800/50 p-5 rounded-2xl md:p-12 flex mb-5 mt-6 flex-col md:flex-row">
-          <div className="w-full">
-            <div className="text-zinc-50 font-semibold text-3xl pb-2">
-              DSA Intern - Crio.Do
-            </div>
-            <div className="text-zinc-400">Jan 2026 - Present</div>
-            <div className="text-zinc-400">
-              <ul className="list-disc ml-5">
-                <li>Creation and management of DSA problems on the Crio site.</li>
-                <li>Resolving tickets regarding queries of users on fullstack projects.</li>
-              </ul>
-            </div>
-          </div>
-          <div className="pl-4">
-            <img
-              src="/images/crio.jpg"
               alt="BIT"
               className="w-60 h-40 rounded-2xl hidden md:block"
             />
