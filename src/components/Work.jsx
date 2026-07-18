@@ -3,16 +3,34 @@ import Projectcard from './Projectcard';
 
 const works = [
   {
+    imgSrc: '/images/p4.png',
+    title: 'Formy-ai',
+    tags: ['NextJS', 'TypeScript','PostgeSQL','Gemini API'],
+    projectLink: 'https://formy-ai-xi.vercel.app/'
+  },
+  {
+    imgSrc: '/images/token.png',
+    title: 'Token Bucket Rate Limiter',
+    tags: ['Redis', 'SQLite','JS','Lua'],
+    projectLink: 'https://github.com/rkt-12/token-bucket-rate-limiter'
+  },
+  {
+    imgSrc: '/images/dlq.png',
+    title: 'Job Queue with DLQ',
+    tags: ['GoLang', 'PostgreSQL','CLI'],
+    projectLink: 'https://github.com/rkt-12/job-queue'
+  },
+  {
     imgSrc: '/images/p1.png',
     title: 'Pixscribe AI creation',
     tags: ['API', 'SaaS','MERN'],
     projectLink: 'https://pixscribe-f.onrender.com/'
   },
   {
-    imgSrc: '/images/p4.png',
-    title: 'Formy-ai',
-    tags: ['NextJS', 'TypeScript','PostgeSQL','Gemini API'],
-    projectLink: 'https://formy-ai-xi.vercel.app/'
+    imgSrc: '/images/cal.png',
+    title: 'Calendar App',
+    tags: ['UI/UX','Framer','React'],
+    projectLink: 'https://calendar-steel-chi.vercel.app/'
   },
   {
     imgSrc: '/images/p2.png',

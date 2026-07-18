@@ -14,8 +14,8 @@ const WorkExp = () => {
             <div className="text-zinc-400">
               <ul className="list-disc ml-5">
                 <li>Creation and management of DSA problems on the Crio site.</li>
-                <li>Created and tested PowerBI modules for users to create interactive dashboards.</li>
-                <li>Resolving tickets regarding queries of users on fullstack projects.</li>
+                <li>Created and tested Jupyter Notebbok and PowerBI modules for users.</li>
+                <li>Resolving tickets regarding queries of users on different projects.</li>
               </ul>
             </div>
           </div>

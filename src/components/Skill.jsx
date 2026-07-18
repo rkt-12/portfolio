@@ -97,6 +97,21 @@ const skillItem = [
     label: 'TypeScript',
     desc: 'Programming Language'
   },
+  {
+    imgSrc: '/images/go.png',
+    label: 'GoLang',
+    desc: 'Programming Language'
+  },
+  {
+    imgSrc: '/images/python.png',
+    label: 'Python',
+    desc: 'Programming Language'
+  },
+  {
+    imgSrc: '/images/jupyter.png',
+    label: 'Jupyter Notebook',
+    desc: 'ML Tool'
+  }
 ];
 
 const Skill = () => {
