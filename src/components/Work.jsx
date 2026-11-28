@@ -3,58 +3,39 @@ import Projectcard from './Projectcard';
 
 const works = [
   {
-    imgSrc: '/images/p4.png',
-    title: 'Formy-ai',
-    tags: ['NextJS', 'TypeScript','PostgeSQL','Gemini API'],
-    projectLink: 'https://formy-ai-xi.vercel.app/'
-  },
-  {
-    imgSrc: '/images/token.png',
-    title: 'Token Bucket Rate Limiter',
-    tags: ['Redis', 'SQLite','JS','Lua'],
-    projectLink: 'https://github.com/rkt-12/token-bucket-rate-limiter'
+    imgSrc: '/images/limitplane.svg',
+    title: 'LimitPlane',
+    desc: 'Multi-tenant rate-limiting gateway in Go with zero third-party dependencies: 6 algorithms in memory or on Redis, Stripe billing, a Kubernetes operator and 400+ tests in CI.',
+    tags: ['GoLang', 'Redis', 'Kubernetes', 'Docker'],
+    projectLink: 'https://github.com/rkt-12/LimitPlane'
   },
   {
     imgSrc: '/images/dlq.png',
     title: 'Job Queue with DLQ',
-    tags: ['GoLang', 'PostgreSQL','CLI'],
+    desc: 'PostgreSQL-backed job queue with at-least-once delivery (FOR UPDATE SKIP LOCKED, advisory locks, idempotency keys), priorities, retries and dead-letter recovery.',
+    tags: ['GoLang', 'PostgreSQL', 'CLI'],
     projectLink: 'https://github.com/rkt-12/job-queue'
+  },
+  {
+    imgSrc: '/images/token.png',
+    title: 'Token Bucket Rate Limiter',
+    desc: 'Standalone rate-limiting API that returns ALLOW or DENY decisions backed by atomic Redis Lua scripts, with no double-spending or race conditions.',
+    tags: ['Redis', 'Lua', 'NodeJS', 'SQLite'],
+    projectLink: 'https://github.com/rkt-12/token-bucket-rate-limiter'
+  },
+  {
+    imgSrc: '/images/p4.png',
+    title: 'Formy-ai',
+    desc: 'AI-powered form builder: generate forms with Gemini, edit them drag-and-drop, publish and analyse responses. Built with Next.js Server Actions and Prisma.',
+    tags: ['NextJS', 'TypeScript', 'PostgreSQL', 'Gemini API'],
+    projectLink: 'https://formy-ai-xi.vercel.app/'
   },
   {
     imgSrc: '/images/p1.png',
     title: 'Pixscribe AI creation',
-    tags: ['API', 'SaaS','MERN'],
+    desc: 'SaaS app that turns text prompts into AI-generated images, with free trial credits before paid plans.',
+    tags: ['API', 'SaaS', 'MERN'],
     projectLink: 'https://pixscribe-f.onrender.com/'
-  },
-  {
-    imgSrc: '/images/cal.png',
-    title: 'Calendar App',
-    tags: ['UI/UX','Framer','React'],
-    projectLink: 'https://calendar-steel-chi.vercel.app/'
-  },
-  {
-    imgSrc: '/images/p2.png',
-    title: 'Brainwave - AI Chatting',
-    tags: ['UI/UX','Tailwind','React'],
-    projectLink: 'https://brainwave-rkt.netlify.app/'
-  },
-  {
-    imgSrc: '/images/p3.png',
-    title: 'Portfolio',
-    tags: ['React', 'Tailwind'],
-    projectLink: '#'
-  },
-  {
-    imgSrc: '/images/p5.png',
-    title: 'Memory Game',
-    tags: ['Game', 'React'],
-    projectLink: 'https://memory-game-rkt.netlify.app/'
-  },
-  {
-    imgSrc: '/images/p6.png',
-    title: 'Weather App',
-    tags: ['React', 'API'],
-    projectLink: 'https://weather-app-rkt.netlify.app/'
   },
 ];
 
@@ -66,8 +47,8 @@ const Work = () => {
                 My portfolio highlights
             </h2>
             <div className="grid gap-x-4 gap-y-5 grid-cols-[repeat(auto-fill,_minmax(280px,_1fr))]">
-                {works.map(({imgSrc,title,tags,projectLink},key)=>(
-                    <Projectcard projectLink={projectLink} key={key} imgSrc={imgSrc} title={title} tags={tags}/>
+                {works.map(({imgSrc,title,desc,tags,projectLink},key)=>(
+                    <Projectcard projectLink={projectLink} key={key} imgSrc={imgSrc} title={title} desc={desc} tags={tags}/>
                 ))}
             </div>
         </div>

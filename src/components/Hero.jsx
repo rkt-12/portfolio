@@ -16,16 +16,16 @@ const Hero = () => {
                                 
                             </span>
                         </span>
-                        Available for work
+                        Open to full-time roles &amp; 6-month internships
                     </div>
                 </div>
                 <h2 className="headline-1 max-w-[15ch] sm:max-w-[20ch] lg:max-w-[15ch] mt-5 mb-8 lg:mb-10">
-                    Tech Enthusiast. Web Developer. Code Crafter. Turning ideas into interactive experiences.
+                    Backend Engineer. Go, Distributed Systems &amp; AI. Building systems that hold up under load.
                 </h2>
                 <div className="flex items-center gap-3">
-                    <button className='bg-sky-400 text-zinc-900 p-3 rounded-2xl font-semibold cursor-pointer' onClick={() => window.open("https://drive.google.com/file/d/12GAIsk2xFq2tPNydx-_LzWRM7m4EE92W/view?usp=sharing", "_blank")}>Download CV &#9698;</button>
+                    <a href="/Raunak_Tripathi_Resume.pdf" download="Raunak_Tripathi_Resume.pdf" className='bg-sky-400 text-zinc-900 p-3 rounded-2xl font-semibold cursor-pointer'>Download CV &#9698;</a>
 
-                    <button className='bg-sky-400 text-zinc-900 p-3 rounded-2xl font-semibold'>Scroll Down &#9660;</button>
+                    <button className='bg-sky-400 text-zinc-900 p-3 rounded-2xl font-semibold cursor-pointer' onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}>Scroll Down &#9660;</button>
                 </div>
             </div>
             <div className=" lg:block">

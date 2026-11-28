@@ -2,12 +2,19 @@ import React from 'react'
 
 const aboutItems = [
   {
-    label: 'Projects done',
-    number: 20
+    label: 'DSA problems solved',
+    number: 1000,
+    suffix: '+'
   },
   {
-    label: 'Years of experience',
-    number: 1.5
+    label: 'Internships',
+    number: 2,
+    suffix: ''
+  },
+  {
+    label: 'Codeforces Specialist',
+    number: 1482,
+    suffix: ''
   }
 ];
 
@@ -17,14 +24,14 @@ const About = () => {
         <div className="container">
             <div className='bg-zinc-800/50 p-7 rounded-2xl md:p-12'>
                 <p className="text-zinc-300 mb-4 md:mb-8 md:text-xl md:max-w-[60ch]">
-                    Hii! I&apos;m Raunak, currently I am in BIT Mesra pursuing Bachelor of Technology in Computer Science and Technology in my 4th year maintaining a CGPA of 8.7. I'm a passionate builder of digital experiences with a love for problem-solving and modern web technologies. From dynamic frontends to efficient backends, I design and develop complete solutions—powered by curiosity, precision, and a drive to create meaningful tech. I also have interest in solving DSA problems and I've solved more than 1000 of them as of now.
+                    Hi, I&apos;m Raunak, a final-year B.Tech Computer Science and Engineering student at BIT Mesra (CGPA 8.65). I build backend systems in Go: a multi-tenant rate-limiting gateway with Redis and a Kubernetes operator, and a PostgreSQL-backed job queue with at-least-once delivery. I&apos;ve interned at Faralpha Technologies (AWS, GCP, CI/CD, event-driven pipelines) and Crio.Do. I&apos;m looking for backend, distributed systems or AI engineering roles and can join immediately.
                 </p>
                 <div className="flex flex-wrap items-center gap-4 md:gap-7">
-                    {aboutItems.map(({label,number},key)=>(
+                    {aboutItems.map(({label,number,suffix},key)=>(
                         <div key={key}>
                             <div className="flex items-center md:mb-2">
                                 <span className="text-2xl font-semibold md:text-4xl">{number}</span>
-                                <span className="text-sky-400 font-semibold md:text-3xl">+</span>
+                                <span className="text-sky-400 font-semibold md:text-3xl">{suffix}</span>
                             </div>
                             <p className="text-sm text-zinc-400">{label}</p>
                         </div>

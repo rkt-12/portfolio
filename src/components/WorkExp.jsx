@@ -13,16 +13,16 @@ const WorkExp = () => {
             <div className="text-zinc-400">Jan 2026 - Present</div>
             <div className="text-zinc-400">
               <ul className="list-disc ml-5">
-                <li>Creation and management of DSA problems on the Crio site.</li>
-                <li>Created and tested Jupyter Notebbok and PowerBI modules for users.</li>
-                <li>Resolving tickets regarding queries of users on different projects.</li>
+                <li>Authored 50+ ML modules end to end (problem statements, test cases, stubs, solutions), used by 1,000+ learners with an average rating of 4.5/5.</li>
+                <li>Built Power BI and Jupyter Notebook modules for live interactive dashboards, achieving an 83% completion rate and cutting learner setup time by 40%.</li>
+                <li>Resolved 400+ student tickets on DSA, SQL, Jupyter and MERN with under 3 hr average response time, and fed recurring doubts back into content fixes that reduced repeat tickets by 60%.</li>
               </ul>
             </div>
           </div>
           <div className="pl-4">
             <img
               src="/images/crio.jpg"
-              alt="BIT"
+              alt="Crio.Do"
               className="w-60 h-40 rounded-2xl hidden md:block"
             />
           </div>
@@ -35,18 +35,17 @@ const WorkExp = () => {
             <div className="text-zinc-400">June 2025 - August 2025</div>
             <div className="text-zinc-400">
               <ul className="list-disc ml-5">
-                <li>Deployed a hospital's application VisionAI on AWS Elastic Beanstalk and Amplify.</li>
-                <li>Coded and shipped a Node.js API on a Virtual Machine using GitHub Actions CI/CD pipeline.</li>
-                <li>Created CI/CD pipelines for a React and Flask application using GCPs standard app engine and Cloudbuild for automateed deployments. </li>
-                <li>Migrated the authentication of a FastAPI application from Auth0 to Supabase authentication.</li>
-                <li>Developed a multi-tenant WordPress platform integrated with a Django backend API (no database), scaled to 100,000+ users, and connected via RabbitMQ with automated workflows.</li>
+                <li>Owned a multi-tenant WordPress hosting platform scaled to 100,000+ users, replacing manual ops with an event-driven provisioning pipeline (FastAPI, RabbitMQ, Argo Events, Argo Workflows) that automates the full tenant lifecycle.</li>
+                <li>Led end-to-end deployment of a React + Django Vision-AI app on AWS (EC2, Elastic Beanstalk, S3, RDS, CloudFront), serving 500+ users with 99% uptime.</li>
+                <li>Automated CI/CD with GitHub Actions (Node.js API on a VM) and GCP Cloud Build (React + Flask), cutting deployment time by 80%.</li>
+                <li>Migrated the authentication of a FastAPI application from Auth0 to Supabase Auth.</li>
               </ul>
             </div>
           </div>
           <div className="pl-4">
             <img
               src="/images/companyLogo.jpeg"
-              alt="BIT"
+              alt="Faralpha Technologies"
               className="w-60 h-40 rounded-2xl hidden md:block"
             />
           </div>

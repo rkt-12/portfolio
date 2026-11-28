@@ -2,7 +2,7 @@ import React from 'react'
 import PropTypes from 'prop-types'
 
 const Projectcard = ({
-    imgSrc,title,tags,projectLink,classes
+    imgSrc,title,desc,tags,projectLink,classes
 }) => {
   return (
     <div className={"relative p-4 rounded-2xl bg-zinc-800 hover:bg-zinc-700/50 active:bg-zinc-700/60 ring-1 ring-inset ring-zinc-50/5 transition-colors "+classes}>
@@ -14,6 +14,11 @@ const Projectcard = ({
                 <h3 className="title-1 mb-3">
                     {title}
                 </h3>
+                {desc && (
+                    <p className="text-sm text-zinc-400 mb-3">
+                        {desc}
+                    </p>
+                )}
                 <div className="flex flex-wrap items-center gap-2">
                     {tags.map((label,key)=>(
                         <span className="h-8 text-sm text-zinc-400 bg-zinc-50/5 grid items-center px-3 rounded-lg" key={key}>
@@ -26,7 +31,7 @@ const Projectcard = ({
                 <span className="material-symbols-rounded" aria-hidden="true">arrow_outward</span>
             </div>
         </div>
-        <a href={projectLink} target='_blank' className="absolute inset-0"></a>
+        <a href={projectLink} target='_blank' rel='noopener noreferrer' aria-label={title} className="absolute inset-0"></a>
     </div>
   )
 }
@@ -34,6 +39,7 @@ const Projectcard = ({
 Projectcard.propTypes={
     imgSrc:PropTypes.string.isRequired,
     title:PropTypes.string.isRequired,
+    desc:PropTypes.string,
     tags:PropTypes.array.isRequired,
     projectLink:PropTypes.string,
     classes:PropTypes.string,

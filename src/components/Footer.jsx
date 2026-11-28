@@ -34,10 +34,6 @@ const socials = [
     href: 'https://www.linkedin.com/in/raunak-kumar-tripathi-51ba8728b/'
   },
   {
-    label: 'Instagram',
-    href: 'https://www.instagram.com/rkt12_'
-  },
-  {
     label: 'E-mail',
     href: 'mailto:raunaktripathi749@gmail.com'
   },
@@ -56,7 +52,7 @@ const Footer = () => {
                     <h2 className="headline-1 mb-8 lg:max-w-[12ch]">
                         Let&apos;s work together today!
                     </h2>
-                    <button className='bg-sky-400 rounded-2xl pt-3 pb-3 pr-3 pl-3 cursor-pointer font-semibold text-zinc-900' onClick={() => window.location.href = "mailto:raunaktripathi749@gmail.com"}>Start Project &#8594;</button>
+                    <button className='bg-sky-400 rounded-2xl pt-3 pb-3 pr-3 pl-3 cursor-pointer font-semibold text-zinc-900' onClick={() => window.location.href = "mailto:raunaktripathi749@gmail.com"}>Email Me &#8594;</button>
                 </div>
                 <div className="grid grid-cols-2 gap-4 lg:pl-20">
                     <div>
@@ -90,7 +86,7 @@ const Footer = () => {
                     <img src="/images/logo.svg" alt="Logo" className="" height={40} width={40}/>
                 </a>
                 <p className="text-zinc-500 text-sm">
-                    &copy; 2025 <span className='text-zinc-200'>RKT</span>
+                    &copy; 2026 <span className='text-zinc-200'>RKT</span>
                 </p>
             </div>
         </div>
